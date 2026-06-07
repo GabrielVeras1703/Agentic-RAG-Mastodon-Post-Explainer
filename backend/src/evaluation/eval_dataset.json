@@ -1,0 +1,165 @@
+[
+    {
+        "id": "meme_matt_damon",
+        "url": "https://mastodon.social/@obrhoff/116702965419653903",
+        "theme": "Pop Culture Meme",
+        "retrieval_keywords": [
+            "Matt Damon",
+            "rescue",
+            "cost",
+            "The Martian",
+            "Interstellar",
+            "Saving Private Ryan"
+        ],
+        "expected_concepts": [
+            "A running internet joke/meme about the fictional cost of rescuing Matt Damon's characters in various movies.",
+            "Mentions of specific movies like The Martian, Interstellar, or Saving Private Ryan."
+        ]
+    },
+    {
+        "id": "politics_dday",
+        "url": "https://mstdn.social/@Strandjunker/116704132016700495",
+        "theme": "Politics / History",
+        "retrieval_keywords": [
+            "D-Day",
+            "WWII",
+            "Germany",
+            "Hitler",
+            "Trump",
+            "comparison"
+        ],
+        "expected_concepts": [
+            "The historical context of D-Day and Nazi Germany.",
+            "The political comparison being made between the rise of fascism in 1930s Germany and modern American politics."
+        ]
+    },
+    {
+        "id": "meme_invincible",
+        "url": "https://mastodon.social/@bencurthoys/116703979749373687",
+        "theme": "AI / Pop Culture Meme",
+        "retrieval_keywords": [
+            "Look what they need to mimic a fraction of our power",
+            "Invincible",
+            "meme",
+            "AI energy consumption",
+            "human brain vs AI processing"
+        ],
+        "expected_concepts": [
+            "The origin of the quote from the animated series 'Invincible' (character Omni-Man).",
+            "The specific meaning of the joke in this post: mocking the massive hardware and energy required by AI data centers compared to the natural efficiency of the human brain."
+        ]
+    },
+    {
+        "id": "tech_stackoverflow",
+        "url": "https://mastodon.social/@nixCraft/116702330805717638",
+        "theme": "Developer Community Drama",
+        "retrieval_keywords": [
+            "Stack Overflow",
+            "AI",
+            "ChatGPT",
+            "moderation",
+            "decline",
+            "traffic"
+        ],
+        "expected_concepts": [
+            "Stack Overflow's reputation for strict or frustrating moderation (closing questions).",
+            "The measurable decline in Stack Overflow's traffic.",
+            "How generative AI models (like ChatGPT) are replacing the need for developers to ask questions on forums."
+        ]
+    },
+    {
+        "id": "joke_oop",
+        "url": "https://mastodon.social/@fribbledom/116703466669299589",
+        "theme": "Programming Humor",
+        "retrieval_keywords": [
+            "Object-oriented programming",
+            "OOP",
+            "inheritance",
+            "problems",
+            "joke"
+        ],
+        "expected_concepts": [
+            "The definition of Object-Oriented Programming (OOP).",
+            "The specific programming concept of 'inheritance' (passing traits from parent to child classes).",
+            "The punchline: how in software development, inheritance often means passing down bugs or complex problems."
+        ]
+    },
+    {
+        "id": "tech_energy_japan",
+        "url": "https://mastodon.social/@MugsysRapSheet/116703362186352955",
+        "theme": "Renewable Energy",
+        "retrieval_keywords": [
+            "Japan",
+            "wind and solar",
+            "ocean platform",
+            "floating renewable energy"
+        ],
+        "expected_concepts": [
+            "Japan's engineering initiative to combine wind and solar power on a single floating ocean platform.",
+            "The goal of generating continuous, 24-hour clean energy by combining these two technologies."
+        ]
+    },
+    {
+        "id": "science_ocean_data",
+        "url": "https://mastodon.world/@davidho/116703753697319527",
+        "theme": "Climate Science",
+        "retrieval_keywords": [
+            "ocean heat content",
+            "measurements",
+            "US climate data",
+            "global ocean observation"
+        ],
+        "expected_concepts": [
+            "The importance of measuring ocean heat content for climate science.",
+            "The fact that the US contributes over half (~53%) of this global data.",
+            "The spatial importance of US measurements (they measure everywhere, making their data structurally critical, not just voluminous)."
+        ]
+    },
+    {
+        "id": "tech_ai_hallucinations",
+        "url": "https://zirk.us/@grammargirl/116704173778333410",
+        "theme": "AI Terminology",
+        "retrieval_keywords": [
+            "AI hallucination",
+            "LLM",
+            "false output",
+            "plausible",
+            "misconception"
+        ],
+        "expected_concepts": [
+            "The technical definition of an AI 'hallucination' (generating false but highly plausible-sounding information).",
+            "The public misunderstanding of the term (assuming it means the AI sounds crazy or 'wacko', rather than level-headed but wrong)."
+        ]
+    },
+    {
+        "id": "quote_data_science",
+        "url": "https://circumstances.run/@mawhrin/116703632427028480",
+        "theme": "Data Science / Statistics",
+        "retrieval_keywords": [
+            "torture the data long enough",
+            "it will confess to anything",
+            "Ronald Coase",
+            "statistics",
+            "p-hacking"
+        ],
+        "expected_concepts": [
+            "The origin of the quote, usually attributed to economist Ronald Coase.",
+            "The statistical concept it refers to (data manipulation, p-hacking, or confirmation bias in data analysis)."
+        ]
+    },
+    {
+        "id": "news_spacex_sp500",
+        "url": "https://mastodon.social/@arstechnica/116698984063039344",
+        "theme": "Finance / Aerospace",
+        "retrieval_keywords": [
+            "SpaceX",
+            "S&P 500",
+            "index inclusion",
+            "profitability rules"
+        ],
+        "expected_concepts": [
+            "What the S&P 500 index is.",
+            "The specific financial or regulatory rules (like consistent profitability) that block or delay companies like SpaceX from fast entry into the index."
+        ]
+    }
+]
